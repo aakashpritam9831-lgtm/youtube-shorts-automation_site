@@ -16,4 +16,4 @@ This project is a personal automation tool designed to help manage and schedule 
 
 For questions about this project, contact:
 
-[YOUR SUPPORT EMAIL]
+aakashpritam9831@gmail.com
